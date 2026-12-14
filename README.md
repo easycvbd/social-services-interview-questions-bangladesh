@@ -1,52 +1,40 @@
-# 🤝 Social Services Interview Questions Bangladesh | সমাজসেবা ইন্টারভিউ প্রশ্ন
+# Social Services Interview Questions Bangladesh — সমাজসেবা ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+সমাজসেবা অধিদপ্তরের ভাইভায় **সরকারি ভাতা, সামাজিক নিরাপত্তা বেষ্টনী** আর বয়স্ক ও প্রতিবন্ধী মানুষের সেবা থেকে প্রশ্ন আসে। এই পেজে **somajseba viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Social Services Interview Questions Bangladesh** by **Easy CV BD** helps social services candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ social services প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/social-services-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**সমাজসেবা ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড সমাজসেবা অধিদপ্তর প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your district.
+2. Why do you want to join Social Services?
+3. What allowances does the government give?
+4. How do you help elderly and disabled people?
+5. How do you serve people honestly?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🤝 Live Social Services Interview Questions | https://easycvbd.com/interview-question-generator/social-services-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **ভাতা কর্মসূচি** — বয়স্ক, বিধবা, প্রতিবন্ধী ভাতা ও মুক্তিযোদ্ধা সম্মানী
+- **সামাজিক নিরাপত্তা** — সামাজিক নিরাপত্তা বেষ্টনীর প্রধান কর্মসূচি
+- **নিজের জেলা** — জেলার ইতিহাস, সমাজসেবা কার্যালয় ও মুক্তিযুদ্ধের ঘটনা
+- **সাম্প্রতিক বিষয়** — দেশের হালনাগাদ খবর ও সাধারণ জ্ঞান
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your district. | নিজের ও জেলার পরিচয় দিন। |
-| 2 | Why do you want to join Social Services? | কেন সমাজসেবা অধিদপ্তরে যোগ দিতে চান? |
-| 3 | What allowances does the government give? | সরকার কী কী ভাতা দেয়? |
-| 4 | How do you help elderly and disabled people? | বয়স্ক ও প্রতিবন্ধী মানুষকে কীভাবে সাহায্য করেন? |
-| 5 | How do you serve people honestly? | মানুষকে সৎভাবে কীভাবে সেবা দেন? |
+- ভাতা, সামাজিক নিরাপত্তা বেষ্টনী ও সাম্প্রতিক বিষয় রিভিশন দিন
+- আনুষ্ঠানিক পোশাকে ভদ্রভাবে উত্তর দিন, সব মূল সার্টিফিকেট সঙ্গে নিন
+- সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise allowances, social safety net, and current affairs. | ভাতা, সামাজিক নিরাপত্তা বেষ্টনী ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Dress formally and answer politely. | আনুষ্ঠানিক পোশাক পরুন ও ভদ্রভাবে উত্তর দিন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ social services category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Government Job CV Format](https://github.com/easycvbd/govt-job-cv-format) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-social services interview questions bangladesh, social services viva bd, somajseba job interview, সমাজসেবা ইন্টারভিউ প্রশ্ন, সমাজসেবা ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — social services interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
